@@ -103,10 +103,11 @@ main { max-width: var(--measure); margin: 0 auto; padding: var(--s12) var(--s6) 
   width: 100%; height: auto; background: #0d0f1c; border-radius: var(--radius);
   box-shadow: 0 1px 2px rgba(32, 31, 29, .08), 0 12px 32px -12px rgba(32, 31, 29, .35);
 }
-.hero.portrait { max-width: 460px; }
-.hero.portrait img { background: none; box-shadow: none; border-radius: 0; }
 .hero .credit { margin-top: var(--s2); text-align: right; font-size: 13px; letter-spacing: .02em; color: var(--muted); }
-.home { max-width: 700px; padding-top: var(--s12); }
+/* Text on the left, portrait on the right; the portrait stacks on top on narrow screens. */
+.home { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: var(--s8); align-items: start; }
+.home .intro { grid-column: 1; grid-row: 1; }
+.home .portrait { grid-column: 2; grid-row: 1; margin: 0; }
 .about { font-size: 20px; line-height: 1.75; margin-bottom: var(--s8); }
 .book { font-size: 16px; color: var(--soft); border-top: 1px solid var(--divider); padding-top: var(--s4); }
 
@@ -213,6 +214,10 @@ table.marks td + td { text-align: right; color: var(--muted); }
   blockquote.pull { font-size: 21px; padding-left: var(--s4); }
   .row3, .row3.wide, .talk { grid-template-columns: minmax(0, 1fr); gap: var(--s1); }
   .feature { padding: var(--s6); }
+}
+@media (max-width: 760px) {
+  .home { display: block; }
+  .home .portrait { max-width: 340px; margin: 0 auto var(--s6); }
 }
 @media (max-width: 700px) {
   .hero { margin-top: var(--s6); padding: 0 var(--s4); }
