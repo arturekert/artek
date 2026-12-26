@@ -88,6 +88,11 @@ main { max-width: var(--measure); margin: 0 auto; padding: var(--s12) var(--s6) 
   font-family: var(--font-heading); font-weight: 600; font-size: 15px; letter-spacing: .12em;
   text-transform: uppercase; color: var(--soft); margin: 0 0 var(--s4);
 }
+/* The qubit guide, highlighted at the top of Lectures */
+.book {
+  font-family: var(--font-heading); font-size: 26px; line-height: 1.4; color: var(--strong);
+  border-left: 2px solid var(--accent); padding: var(--s1) 0 var(--s1) var(--s6); margin: 0 0 var(--s8);
+}
 .section-title { font-size: 38px; line-height: 1.15; margin: 0 0 var(--s6); }
 .split { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: var(--s12); align-items: start; margin-bottom: var(--s12); }
 .split.even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s6); }
@@ -110,7 +115,6 @@ main { max-width: var(--measure); margin: 0 auto; padding: var(--s12) var(--s6) 
 .home .portrait { grid-column: 2; grid-row: 1; margin: 0; }
 .home .credit { margin-top: var(--s2); text-align: center; font-size: 13px; line-height: 1.5; color: var(--muted); }
 .about { font-size: 20px; line-height: 1.75; margin-bottom: var(--s8); }
-.book { font-size: 16px; color: var(--soft); border-top: 1px solid var(--divider); padding-top: var(--s4); }
 
 /* ── Buttons & cards ──────────────────────────────────────────────────── */
 .buttons { display: flex; flex-wrap: wrap; gap: var(--s3); }
@@ -212,6 +216,7 @@ table.marks td + td { text-align: right; color: var(--muted); }
   .page-title { font-size: 40px; }
   .section-title, .feature h2 { font-size: 30px; }
   .lede { font-size: 21px; }
+  .book { font-size: 21px; padding-left: var(--s4); }
   blockquote.pull { font-size: 21px; padding-left: var(--s4); }
   .row3, .row3.wide, .talk { grid-template-columns: minmax(0, 1fr); gap: var(--s1); }
   .feature { padding: var(--s6); }
